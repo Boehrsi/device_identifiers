@@ -1,4 +1,4 @@
-// [2026-12-27 06:56:01.338107] Auto generated file, do not change.
+// [2026-12-28 19:52:57.477640] Auto generated file, do not change.
 
 // coverage:ignore-file
 // ignore_for_file: type=lint, unused_element, lines_longer_than_80_chars
@@ -2153,7 +2153,7 @@ const Map<String, String> _androidA = {
   'A75 Pro 5G': 'Telstra T-Elite 5G',
   'A750': 'A750 / INOI A75 Elegance',
   'A76Plus': 'A76Plus / A76plus',
-  'A780G': 'A780G / A780G1',
+  'A780G': 'A780G / A780G1 / A780G2',
   'A79': 'A79 Tablet / A79',
   'A7Pro': 'A7PRO',
   'A7S': 'A7S / A7S EEA',
@@ -2869,6 +2869,7 @@ const Map<String, String> _androidA = {
   'AT-M130': 'Kids Phone',
   'AT-M140': 'Style Folder 2',
   'AT-M150': 'Kids Phone 2',
+  'AT-M160': 'Style Folder 3',
   'AT10-A': 'AT10-A/AT15-A (Japan: AT503)',
   'AT1002J': 'AT1002 / AT1002J',
   'AT10LE-A': 'AT10LE-A/AT15LE-A/AT10PE-A/AT15PE-A  (Japan: AT703)',
@@ -5767,6 +5768,7 @@ const Map<String, String> _androidE = {
   'E940-3045-00': 'Gigaset GX50',
   'E940-3045-01': 'Gigaset GX50 EP',
   'E940-3060-00': 'GTX50',
+  'E940-3080-00': 'vtech VKS 10',
   'E980U': 'E980',
   'E9XG-A05-M': 'Chameleon-H',
   'EA Connected': 'Wear',
@@ -9178,6 +9180,7 @@ const Map<String, String> _androidI = {
   'IN3048SL': 'Apex Challenger',
   'IN3058SL': 'Apex Master',
   'INCLO GOOGLE TV 4K': 'INCLO',
+  'INCLO SMART TV': 'INCLO',
   'INDURAMA GOOGLE TV': 'INDURAMA / Indurama',
   'INDURAMA GOOGLE TV 4K': 'Indurama',
   'INDURAMA SMART TV 2K': 'INDURAMA',
@@ -14497,6 +14500,7 @@ const Map<String, String> _androidO = {
   'OPD2613': 'Pad Air6',
   'OPD2614': 'Pad Air6',
   'OPD2615': 'Pad 6 F Lite Edition',
+  'OPD2620': 'Pad 6',
   'OPD2621': 'OnePlus Pad Go 2r Lite Edition',
   'OPG01': 'Find X2 Pro',
   'OPG02': 'OPG02_jp_kdi',
@@ -16705,6 +16709,7 @@ const Map<String, String> _androidR = {
   'RT10 Pro': 'RT10_Pro_EEA',
   'RT101A9': 'RT101A',
   'RT11': 'RT11_EEA',
+  'RT1310B': 'RT1310B / RT1310B_US',
   'RT2': 'RT2_EEA',
   'RT3': 'RT3_S_EEA / RT3_T / RT3_T_EEA',
   'RT3 Plus': 'RT3_Plus_EEA',
@@ -16720,6 +16725,8 @@ const Map<String, String> _androidR = {
   'RT80A9': 'RT80A',
   'RT9': 'RT9_EEA',
   'RTC-tablet': 'RTC-700A',
+  'RTC_M102': 'RTC_M102 / RTC_M102_ROW / RTC_M102_US',
+  'RTC_M82': 'RTC_M82 / RTC_M82_US',
   'RTK D1': 'Racer',
   'RTK V8': 'Blade',
   'RTK V9': 'V9',
@@ -23349,6 +23356,8 @@ const Map<String, String> _androidV = {
   'VR6031': 'Vulcan VR6031',
   'VR6032': 'Vulcan VR6032',
   'VRS6 Plus': 'VRS6_Plus',
+  'VS102-M': 'Verifone Victa SoftPOS Mobile',
+  'VS102-P': 'Softpos portable',
   'VS1688': 'VS1688_EEA',
   'VS4011': 'TEMPO S11',
   'VS415PP': 'LG Optimus Zone 2',
